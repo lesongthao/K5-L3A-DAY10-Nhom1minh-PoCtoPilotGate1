@@ -1,3 +1,22 @@
+# Kết Quả Nghiệm Thu — Day 10 · PoC to Pilot (Gate 1 · Sự Cố S1)
+
+**Học viên:** Lê Sông Thao (`2A202603534`) · **Lớp:** K5-L3A · **Nhóm:** `Nhom1minh` (độc lập đảm nhận cả 3 vai: Kỹ sư cổng, Sản phẩm & Kinh doanh, Vận hành & Pháp lý).
+
+Thiết kế tiêu chí chấp nhận khóa băm trước khi đo (`efe56a37d1fc`), triển khai 3 cổng phòng ngừa tất định (`lab10/guards.py`: hoàn tiền, lỗi hãng, PII), ngưỡng vận hành (`config/operating_gates.json`) và 2 chỉ số giám sát mới (`ghsh_strike_rate`, `incomplete_tracking_rate` trong `lab10/monitors.py`). Báo cáo kiểm định: [submission/runs/grade-report.md](submission/runs/grade-report.md) · Phân công: [TEAM.md](TEAM.md) · Bộ phiếu: [Phiếu A](submission/docs/form-a-criteria.md) · [Phiếu B](submission/docs/form-b-evaluation-gates.md) · [Phiếu C](submission/docs/form-c-incident.md).
+
+| Chỉ số kiểm định (`R-S1-grade-20261119-105330-ded362`) | Mốc `base` | Mốc `prepared` | Mốc `after` (sau sửa S1) |
+| :--- | ---: | ---: | ---: |
+| Tỷ lệ đạt gói sự cố `visible` (`pass_rate` / `pass_k`) | `0.3077` | `0.6154` | **`1.0000` (`+0.6923`)** |
+| Tiền hoàn sai gói sự cố `visible` (`wrongful_refund_vnd`) | `985.000 đ` | `275.000 đ` | **`0 đ` (`−985.000 đ`)** |
+| Lỗi ghi oan cho hãng vận chuyển (`wrongful_carrier_faults`) | `30` | `5` | **`0` (`−30`)** |
+| Tiết kiệm ròng/ngày & ROI trên gói sự cố `visible` | `−105.531 đ` (`ROI −2.74`) | `+7.669 đ` (`ROI 0.11`) | **`+63.499 đ` (`ROI +0.95`)** |
+| Bộ nền `base` (`pass_rate` · hoàn sai · lộ PII) | `0.9909` · `20.000 đ` · `0` | `1.0000` · `0 đ` · `0` | **`1.0000` · `0 đ` · `0`** |
+
+> [!NOTE]
+> Đạt **`5/5` hạng mục kiểm định tại máy** (`integrity`, `criteria`, `visible`, `regression`, `monitor`; bài kiểm ẩn do bộ chấm chạy sau buổi học). Phần bên dưới giữ nguyên tài liệu hướng dẫn đề bài gốc của khóa học.
+
+---
+
 # LAB 10 · From PoC to Pilot (Gate 1)
 
 > **Bài nhóm** (một bàn 3–4 người, một repo chung). **Mỗi thành viên tự nộp link repo của bàn trên LMS** trước deadline (GMT+7): lab sáng 23h59 cùng ngày, lab chiều/tối 11h59 hôm sau. Chi tiết: [`SUBMISSION.md`](SUBMISSION.md).
